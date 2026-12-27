@@ -1,0 +1,10 @@
+Designator,Quantity,Manufacturer,Part number,Description,Package
+U1,1,Microchip,ATTINY402-SSN,"8-bit microcontroller, 4 KB flash",SOIC-8
+"D1, D2, D3, D4, D5, D6, D7, D8, D9, D10, D11, D12, D13, D14",14,Worldsemi,WS2812B-2020-V6,"RGB LED with built-in controller, 5 V","2.2 × 2.0 mm, 4 pads"
+J1,1,GCT,USB4135-GF-A,"USB-C connector, power only, 6 contacts","SMD, top mount"
+SW1,1,C&K,PTS810 SJM 250 SMTR LFS,"Push button, 160 gf","SMD, 4.2 × 3.2 × 2.5 mm"
+F1,1,Bourns,MF-PSMF050X-2,"Resettable fuse, 0.5 A hold, 6 V",0805
+"R1, R2",2,Yageo,RC0402FR-075K1L,"Resistor, 5.1 kΩ, 1%",0402
+R3,1,Yageo,RC0402FR-07330RL,"Resistor, 330 Ω, 1%",0402
+C1,1,Samsung,CL10A475KO8NNNC,"Capacitor, 4.7 µF, 16 V, X5R, 10%",0603
+"C2, C3, C4, C5, C6, C7, C8, C9",8,Murata,GRM155R71C104KA88D,"Capacitor, 0.1 µF, 16 V, X7R, 10%",0402
