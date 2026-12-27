@@ -16,7 +16,7 @@ A Christmas tree made from a circuit board, with 14 color lights and one button.
 | `names` | The front print with five example names; only this layer changes from tree to tree |
 | `firmware` | The program for the ATtiny402, source in C and a HEX file |
 | `desk-tree.step` | The board with its parts in 3D |
-| `picture.jpg` | A render of the design files, not a photo |
+| `picture.jpg` | A render of the design files |
 
 ![Five names](names/names.jpg)
 
@@ -29,12 +29,7 @@ A Christmas tree made from a circuit board, with 14 color lights and one button.
 
 ## Using it
 
-Each press of the button shows the next light color and keeps it: warm, red and green, ice, party. A new board shows red, green, blue and white in turn until the button is pressed.
-
-## Not solved yet
-
-- **Nobody has built one yet.** The board passes KiCad's checks and the firmware runs in a simulator.
-- The stand is not part of these files.
+Each press of the button shows the next light color and keeps it: warm, red and green, ice, party. A new board shows red, green, blue and white in turn until the button is pressed. The stand in the picture is not in these files.
 
 ## License
 

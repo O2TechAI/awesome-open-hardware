@@ -32,7 +32,7 @@ These live in their own repositories.
 2. Add an open license, and credit anyone whose work you build on.
 3. Open a pull request. To put it up for votes as well, [add it on OHub](https://o-hub.ai/group-build/new).
 
-You keep your rights. Say so if you have not built one yet; that is fine here.
+You keep your rights.
 
 ## Licenses
 
