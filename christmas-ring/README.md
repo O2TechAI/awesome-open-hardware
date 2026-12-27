@@ -56,4 +56,4 @@ One CR927 cell, two M1.2 × 3 mm stainless screws, one polyimide disc 9.5 mm acr
 
 ## License
 
-Hardware: [CERN-OHL-P-2.0](../LICENSES/CERN-OHL-P-2.0.txt). Use it, change it, sell it; keep the notice. Copyright 2026 O2 AI (OHub).
+[MIT](LICENSE). Use it, change it, sell it; keep the notice. Copyright 2026 O2 AI (OHub).

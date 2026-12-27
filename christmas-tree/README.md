@@ -38,4 +38,4 @@ Each press of the button shows the next light color and keeps it: warm, red and 
 
 ## License
 
-Hardware: [CERN-OHL-P-2.0](../LICENSES/CERN-OHL-P-2.0.txt). Firmware: [MIT](../LICENSES/MIT.txt). Copyright 2026 O2 AI (OHub).
+[MIT](LICENSE), the board and the firmware. Copyright 2026 O2 AI (OHub).
