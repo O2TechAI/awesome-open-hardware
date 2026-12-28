@@ -2,6 +2,8 @@
 
 A gold star over a small fir, on a cord. Touch the star and it lights up.
 
+Not built yet: nobody has made one from these files so far.
+
 ![Christmas necklace](picture.jpg)
 
 **[Want one made? Vote for it on OHub](https://o-hub.ai/group-build/christmas-necklace)**. Voting is free.

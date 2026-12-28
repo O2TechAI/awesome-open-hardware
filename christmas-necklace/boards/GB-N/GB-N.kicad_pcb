@@ -4048,7 +4048,7 @@
 		(layer "Edge.Cuts")
 		(uuid "d7059e7d-1921-42ed-8572-ce34c7651c8f")
 	)
-	(gr_text "DEC 25  2026"
+	(gr_text "2027"
 		(at 100 99.05 0)
 		(layer "F.SilkS")
 		(uuid "518a9042-9c18-4622-b04a-fd27d446a830")
